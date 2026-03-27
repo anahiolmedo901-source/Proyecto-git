@@ -1,2 +1,5 @@
 Proyecto Inicial
+HEAD
 Funcionalidad 1
+Funcionalidad 2
+rama2
